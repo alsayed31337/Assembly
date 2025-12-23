@@ -1,0 +1,9 @@
+*
+
+!.gitignore
+!README.md
+!*/
+!*.asm
+!*.inc
+# !*.md
+!makefile
